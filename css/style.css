@@ -31,7 +31,15 @@ a{
 
 .skip-link{
     position: absolute;
-    left: -9999px;
+    top: -3em;
+    background-color: black;
+    color: white;
+    padding: .5em 1em;
+    font-weight: bold;
+}
+
+.skip-link:focus{
+    top: 0;
 }
 
 .navbar{
