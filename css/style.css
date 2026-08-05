@@ -12,7 +12,6 @@ body{
     background-color: var(--bs-body-bg);
     color: var(--bs-body-color);
     font-family: var(--bs-body-font-family);
-    overflow-x: hidden;
 }
 
 h1,
